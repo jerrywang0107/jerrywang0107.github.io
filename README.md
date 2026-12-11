@@ -1,4 +1,4 @@
-# This is Jerry.X.Wang's website.
+# This is JerryWang's website.
 
 ## 19-tone Equal Temperament Instrument
 
